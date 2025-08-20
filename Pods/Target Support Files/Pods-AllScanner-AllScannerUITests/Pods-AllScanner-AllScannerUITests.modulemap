@@ -1,0 +1,6 @@
+framework module Pods_AllScanner_AllScannerUITests {
+  umbrella header "Pods-AllScanner-AllScannerUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

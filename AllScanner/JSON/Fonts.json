@@ -1,0 +1,489 @@
+{
+    "Fonts": [
+        {
+            "FontName": "Times New Roman",
+            "ID": "0",
+            "PostScript": "Times New Roman-Regular"
+        },
+        {
+            "FontName": "2Toon",
+            "ID": "1",
+            "PostScript": "2Toon"
+        },
+        {
+            "FontName": "AachenBT",
+            "ID": "2",
+            "PostScript": "AachenBT-Bold"
+        },
+        {
+            "FontName": "Adlery Pro Blockletter",
+            "ID": "3",
+            "PostScript": "AdleryPro-Blockletter"
+        },
+        {
+            "FontName": "Aleo",
+            "ID": "4",
+            "PostScript": "Aleo-Regular"
+        },
+        {
+            "FontName": "Alex Brush",
+            "ID": "5",
+            "PostScript": "AlexBrush-Regular"
+        },
+        {
+            "FontName": "Amapola",
+            "ID": "7",
+            "PostScript": "AmapolaNormal"
+        },
+        {
+            "FontName": "Amaranth",
+            "ID": "8",
+            "PostScript": "Amaranth-BoldItalic"
+        },
+        {
+            "FontName": "Amaze",
+            "ID": "9",
+            "PostScript": "AmazeBold"
+        },
+        {
+            "FontName": "American Purpose",
+            "ID": "15",
+            "PostScript": "AmericanPurpose"
+        },
+        {
+            "FontName": "AngryBirds",
+            "ID": "16",
+            "PostScript": "AngryBirds-Regular"
+        },
+        {
+            "FontName": "AntsyPants",
+            "ID": "18",
+            "PostScript": "AntsyPants"
+        },
+        {
+            "FontName": "Aqua Grotesque",
+            "ID": "19",
+            "PostScript": "AquaGrotesque"
+        },
+        {
+            "FontName": "Arial Rounded MT Bold",
+            "ID": "21",
+            "PostScript": "ArialRoundedMTBold"
+        },
+        {
+            "FontName": "Arial",
+            "ID": "22",
+            "PostScript": "ArialMT"
+        },
+        {
+            "FontName": "Arial",
+            "ID": "23",
+            "PostScript": "Arial-BoldMT"
+        },
+        {
+            "FontName": "Arizonia",
+            "ID": "24",
+            "PostScript": "Arizonia-Regular"
+        },
+        {
+            "FontName": "Athelas",
+            "ID": "25",
+            "PostScript": "Athelas-Bold"
+        },
+        {
+            "FontName": "Avenir LT Std",
+            "ID": "26",
+            "PostScript": "AvenirLTStd-Roman"
+        },
+        {
+            "FontName": "Avenir LT Std",
+            "ID": "27",
+            "PostScript": "AvenirLTStd-Medium"
+        },
+        {
+            "FontName": "Avenir LT Std",
+            "ID": "28",
+            "PostScript": "AvenirLTStd-Heavy"
+        },
+        {
+            "FontName": "Avenir LT Std",
+            "ID": "29",
+            "PostScript": "AvenirLTStd-Black"
+        },
+        {
+            "FontName": "Averia Sans Libre",
+            "ID": "30",
+            "PostScript": "AveriaSansLibre-Regular"
+        },
+        {
+            "FontName": "Averia Sans Libre",
+            "ID": "31",
+            "PostScript": "AveriaSansLibre-Bold"
+        },
+        {
+            "FontName": "Bangers",
+            "ID": "32",
+            "PostScript": "Bangers-Regular"
+        },
+        {
+            "FontName": "Bebas Neue",
+            "ID": "33",
+            "PostScript": "BebasNeueRegular"
+        },
+        {
+            "FontName": "Bebas",
+            "ID": "34",
+            "PostScript": "Bebas"
+        },
+        {
+            "FontName": "Berlin Sans FB",
+            "ID": "36",
+            "PostScript": "BerlinSansFB-Reg"
+        },
+        {
+            "FontName": "Bira PERSONAL USE ONLY",
+            "ID": "37",
+            "PostScript": "Bira-PERSONALUSEONLY"
+        },
+        {
+            "FontName": "BlackChancery",
+            "ID": "38",
+            "PostScript": "BlackChancery"
+        },
+        {
+            "FontName": "Blockletter",
+            "ID": "39",
+            "PostScript": "Blockletter"
+        },
+        {
+            "FontName": "Bookman Old Style",
+            "ID": "40",
+            "PostScript": "BookmanOldStyle-Bold"
+        },
+        {
+            "FontName": "Brush Script MT",
+            "ID": "41",
+            "PostScript": "BrushScriptMT"
+        },
+        {
+            "FontName": "Brush Script Std",
+            "ID": "42",
+            "PostScript": "BrushScriptStd"
+        },
+        {
+            "FontName": "Capture it",
+            "ID": "43",
+            "PostScript": "Captureit"
+        },
+        {
+            "FontName": "Century Gothic",
+            "ID": "44",
+            "PostScript": "CenturyGothic"
+        },
+        {
+            "FontName": "Century Gothic",
+            "ID": "45",
+            "PostScript": "CenturyGothic-Bold"
+        },
+        {
+            "FontName": "Century Gothic",
+            "ID": "46",
+            "PostScript": "CenturyGothic-BoldItalic"
+        },
+        {
+            "FontName": "Coco Gothic Small Caps",
+            "ID": "48",
+            "PostScript": "CocoGothicSmallCaps-Bold"
+        },
+        {
+            "FontName": "Cocon",
+            "ID": "49",
+            "PostScript": "Cocon-Bold"
+        },
+        {
+            "FontName": "Colaborate Bold",
+            "ID": "50",
+            "PostScript": "Colaborate-Bold"
+        },
+        {
+            "FontName": "Cyberverse Condensed",
+            "ID": "51",
+            "PostScript": "CyberverseCondensed"
+        },
+        {
+            "FontName": "Dancing Script",
+            "ID": "52",
+            "PostScript": "DancingScript"
+        },
+        {
+            "FontName": "Dumpling",
+            "ID": "53",
+            "PostScript": "&Dumpling"
+        },
+        {
+            "FontName": "EmojiOne",
+            "ID": "54",
+            "PostScript": "EmojiOneColor"
+        },
+        {
+            "FontName": "Eras Demi ITC",
+            "ID": "55",
+            "PostScript": "ErasITC-Demi"
+        },
+        {
+            "FontName": "Franchise",
+            "ID": "57",
+            "PostScript": "Franchise-Bold"
+        },
+        {
+            "FontName": "Freehand521 BT",
+            "ID": "58",
+            "PostScript": "Freehand521BT-RegularC"
+        },
+        {
+            "FontName": "Gorditas",
+            "ID": "60",
+            "PostScript": "Gorditas-Regular"
+        },
+        {
+            "FontName": "Highbinder Rough",
+            "ID": "61",
+            "PostScript": "Highbinder-Rough"
+        },
+        {
+            "FontName": "Iceberg",
+            "ID": "62",
+            "PostScript": "Iceberg-Regular"
+        },
+        {
+            "FontName": "Intro Inline",
+            "ID": "63",
+            "PostScript": "Intro-Inline"
+        },
+        {
+            "FontName": "Keltonn",
+            "ID": "64",
+            "PostScript": "Keltonn"
+        },
+        {
+            "FontName": "Learning Curve",
+            "ID": "65",
+            "PostScript": "LearningCurve-Bold"
+        },
+        {
+            "FontName": "Montserrat",
+            "ID": "66",
+            "PostScript": "Montserrat-Hairline"
+        },
+        {
+            "FontName": "Montserrat",
+            "ID": "67",
+            "PostScript": "Montserrat-Regular"
+        },
+        {
+            "FontName": "Montserrat",
+            "ID": "68",
+            "PostScript": "Montserrat-Bold"
+        },
+        {
+            "FontName": "Montserrat",
+            "ID": "69",
+            "PostScript": "Montserrat-ExtraBold"
+        },
+        {
+            "FontName": "Montserrat",
+            "ID": "70",
+            "PostScript": "Montserrat-SemiBold"
+        },
+        {
+            "FontName": "Myriad Pro",
+            "ID": "71",
+            "PostScript": "MyriadPro-Regular"
+        },
+        {
+            "FontName": "Nunito Sans",
+            "ID": "72",
+            "PostScript": "NunitoSans-SemiBold"
+        },
+        {
+            "FontName": "Open Sans",
+            "ID": "73",
+            "PostScript": "OpenSans-BoldItalic"
+        },
+        {
+            "FontName": "Open Sans",
+            "ID": "74",
+            "PostScript": "OpenSans"
+        },
+        {
+            "FontName": "Open Sans",
+            "ID": "75",
+            "PostScript": "OpenSans-Bold"
+        },
+        {
+            "FontName": "Open Sans",
+            "ID": "76",
+            "PostScript": "OpenSans-Semibold"
+        },
+        {
+            "FontName": "Poetsen One",
+            "ID": "77",
+            "PostScript": "PoetsenOne-Regular"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "79",
+            "PostScript": "Poppins-Light"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "80",
+            "PostScript": "Poppins-Medium"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "81",
+            "PostScript": "Poppins-Regular"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "86",
+            "PostScript": "Poppins-BoldItalic"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "87",
+            "PostScript": "Poppins-MediumItalic"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "89",
+            "PostScript": "Poppins-ExtraBoldItalic"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "90",
+            "PostScript": "Poppins-Bold"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "91",
+            "PostScript": "Poppins-SemiBoldItalic"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "92",
+            "PostScript": "Poppins-ExtraBold"
+        },
+        {
+            "FontName": "Poppins",
+            "ID": "94",
+            "PostScript": "Poppins-SemiBold"
+        },
+        {
+            "FontName": "Product Sans",
+            "ID": "96",
+            "PostScript": "ProductSans-Bold"
+        },
+        {
+            "FontName": "Proxima Nova Soft",
+            "ID": "98",
+            "PostScript": "ProximaNovaSoft-Bold"
+        },
+        {
+            "FontName": "Proxima Nova Soft",
+            "ID": "100",
+            "PostScript": "ProximaNovaSoft-Regular"
+        },
+        {
+            "FontName": "Proxima Nova Soft",
+            "ID": "101",
+            "PostScript": "ProximaNovaSoft-Semibold"
+        },
+        {
+            "FontName": "Qikki Reg",
+            "ID": "102",
+            "PostScript": "QikkiReg"
+        },
+        {
+            "FontName": "Raleway SemiBold",
+            "ID": "103",
+            "PostScript": "Raleway-SemiBold"
+        },
+        {
+            "FontName": "Remachine Script Personal Use",
+            "ID": "104",
+            "PostScript": "RemachineScriptPersonalUse"
+        },
+        {
+            "FontName": "Rex Bold",
+            "ID": "105",
+            "PostScript": "RexBold"
+        },
+        {
+            "FontName": "Roboto",
+            "ID": "106",
+            "PostScript": "Roboto-Bold"
+        },
+        {
+            "FontName": "Roboto",
+            "ID": "107",
+            "PostScript": "Roboto-Medium"
+        },
+        {
+            "FontName": "Roboto",
+            "ID": "108",
+            "PostScript": "Roboto-Regular"
+        },
+        {
+            "FontName": "Roboto",
+            "ID": "109",
+            "PostScript": "Roboto-Thin"
+        },
+        {
+            "FontName": "Script MT Bold",
+            "ID": "110",
+            "PostScript": "ScriptMTBold"
+        },
+        {
+            "FontName": "Segoe Print",
+            "ID": "111",
+            "PostScript": "SegoePrint-Bold"
+        },
+        {
+            "FontName": "Segoe UI Historic",
+            "ID": "112",
+            "PostScript": "SegoeUIHistoric"
+        },
+        {
+            "FontName": "Source Code Pro",
+            "ID": "113",
+            "PostScript": "SourceCodePro-Black"
+        },
+        {
+            "FontName": "Tahoma",
+            "ID": "114",
+            "PostScript": "Tahoma"
+        },
+        {
+            "FontName": "Times New Roman",
+            "ID": "115",
+            "PostScript": "TimesNewRomanPS-BoldItalicMT"
+        },
+        {
+            "FontName": "Times New Roman",
+            "ID": "116",
+            "PostScript": "TimesNewRomanPS-BoldMT"
+        },
+        {
+            "FontName": "Times New Roman",
+            "ID": "117",
+            "PostScript": "TimesNewRomanPS-ItalicMT"
+        },
+        {
+            "FontName": "Times New Roman",
+            "ID": "118",
+            "PostScript": "TimesNewRomanPSMT"
+        }
+    ]
+}

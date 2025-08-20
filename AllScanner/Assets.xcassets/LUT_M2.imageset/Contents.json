@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "LUT_M02.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

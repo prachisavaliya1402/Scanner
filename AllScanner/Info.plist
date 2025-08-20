@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Scanner</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.4</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<key>LSApplicationCategoryType</key>
+	<string></string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>App needs Access Your camera For Scan Document or image </string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>App needs Access Your library For Scan Document or image </string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>This identifier will be used to deliver personalized ads to you.</string>
+	<key>SKAdNetworkItems</key>
+	<array>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>v9wttpbfk9.skadnetwork</string>
+		</dict>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>n38lu8286q.skadnetwork</string>
+		</dict>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>cstr6suwn9.skadnetwork</string>
+		</dict>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Inter-Black.ttf</string>
+		<string>Inter-Bold.ttf</string>
+		<string>Inter-ExtraBold.ttf</string>
+		<string>Inter-ExtraLight.ttf</string>
+		<string>Inter-Light.ttf</string>
+		<string>Inter-Medium.ttf</string>
+		<string>Inter-Regular.ttf</string>
+		<string>Inter-SemiBold.ttf</string>
+		<string>Inter-Thin.ttf</string>
+		<string>FerroRosso.ttf</string>
+		<string>ProximaNovaSoft-Medium_5.otf</string>
+		<string>BRLNSDB_5.TTF</string>
+		<string>Montserrat-Regular_5.otf</string>
+		<string>Product Sans Italic.ttf</string>
+		<string>AvenirLTStd-BlackOblique.otf</string>
+		<string>Raleway-ExtraBold.ttf</string>
+		<string>5_2.ttf</string>
+		<string>GOOD TIMES RG.TTF</string>
+		<string>good times rg_9.ttf</string>
+		<string>segoeprb.ttf</string>
+		<string>BerkshireSwash-Regular.ttf</string>
+		<string>Bauhaus-93.ttf</string>
+		<string>Available.ttf</string>
+		<string>Anton.ttf</string>
+		<string>BodonBd.ttf</string>
+		<string>typeface.ttf</string>
+		<string>Milkshake_3de45646d19b2839020f16d637766759.ttf</string>
+		<string>Good Unicorn - TTF.ttf</string>
+		<string>ZOMBIE.TTF</string>
+		<string>American Captain_4.ttf</string>
+		<string>Allura-Regular.otf</string>
+		<string>timesi_6.ttf</string>
+		<string>HighbinderRough.ttf</string>
+		<string>timesbi_6.ttf</string>
+		<string>BOOKOSB_6.TTF</string>
+		<string>Cyberverse Condensed_9.otf</string>
+		<string>AvenirLTStd-Medium_A.otf</string>
+		<string>AvenirLTStd-Heavy.otf</string>
+		<string>BrushScriptStd.otf</string>
+		<string>SourceCodePro-Black_5.ttf</string>
+		<string>OpenSans-BoldItalic_E.ttf</string>
+		<string>Poppins-ExtraBold.otf</string>
+		<string>Intro Inline.otf</string>
+		<string>MONTSERRAT-HAIRLINE.OTF</string>
+		<string>GOTHICBI_5.TTF</string>
+		<string>Amaze-Bold.ttf</string>
+		<string>ColabBol_9.otf</string>
+		<string>BRUSHSCI_6.TTF</string>
+		<string>fontstyle03.TTF</string>
+		<string>Cocon-Bold.otf</string>
+		<string>Raleway-Regular.ttf</string>
+		<string>Raleway-Medium.ttf</string>
+		<string>Raleway-Bold.ttf</string>
+		<string>Raleway-Black.ttf</string>
+		<string>Raleway-SemiBold.ttf</string>
+		<string>ProximaNovaSoft-Regular_5.otf</string>
+		<string>angrybirds-regular_9.ttf</string>
+		<string>hw_5.ttf</string>
+		<string>AlexBrush-Regular.ttf</string>
+		<string>Roboto-Bold.ttf</string>
+		<string>roboto.thin.ttf</string>
+		<string>Roboto-Medium.ttf</string>
+		<string>&amp;Dumpling.ttf</string>
+		<string>OpenSans-Regular_E.ttf</string>
+		<string>AvenirLTStd-Roman.otf</string>
+		<string>AvenirLTStd-Black.otf</string>
+		<string>Century Gothic Bold_8.ttf</string>
+		<string>EmojiOneColor.otf</string>
+		<string>Montserrat-ExtraBold.ttf</string>
+		<string>MyriadPro-Regular.otf</string>
+		<string>ProximaNovaSoft-Semibold_5.otf</string>
+		<string>ProximaNovaSoft-Bold_5.otf</string>
+		<string>AachenBTBold.ttf</string>
+		<string>times_0.ttf</string>
+		<string>Rex Bold_9.otf</string>
+		<string>Adlery-Pro-Blockletter-trial.ttf</string>
+		<string>tt0173m_.ttf</string>
+		<string>seguihis.ttf</string>
+		<string>segoeprb.ttf</string>
+		<string>Poppins-SemiBoldItalic.otf</string>
+		<string>Poppins-BoldItalic.otf</string>
+		<string>keltonn.ttf</string>
+		<string>Montserrat-Light_5.otf</string>
+		<string>antsypants.regular.ttf</string>
+		<string>Capture_it_6.ttf</string>
+		<string>Iceberg-Regular_0.ttf</string>
+		<string>Arizonia-Regular_6.ttf</string>
+		<string>Poppins-MediumItalic.otf</string>
+		<string>m.TTF</string>
+		<string>ERASDEMI_5.TTF</string>
+		<string>Amapola-Regular.ttf</string>
+		<string>Product Sans Italic.ttf</string>
+		<string>Athelas-Bold.ttf</string>
+		<string>Bangers_3.ttf</string>
+		<string>AveriaSansLibre-Bold_A.ttf</string>
+		<string>Product Sans Bold.ttf</string>
+		<string>ERASDEMI_5.TTF</string>
+		<string>Arial Rounded MT Bold.ttf</string>
+		<string>AveriaSansLibre-Regular_A.ttf</string>
+		<string>BEBAS___.ttf</string>
+		<string>Amaranth-BoldItalic.ttf</string>
+		<string>Poppins-Light.otf</string>
+		<string>Montserrat-SemiBold.ttf</string>
+		<string>Montserrat-Regular.ttf</string>
+		<string>Montserrat-Bold.ttf</string>
+		<string>Arial.ttf</string>
+		<string>Arial Bold.ttf</string>
+		<string>OpenSans-Semibold_C.ttf</string>
+		<string>OpenSans-Bold_C.ttf</string>
+		<string>BebasNeueRegular.ttf</string>
+		<string>tt1018m_5.ttf</string>
+		<string>Franchise-Bold_0.ttf</string>
+		<string>amapolanormal.ttf</string>
+		<string>RemachineScript_Personal_Use.ttf</string>
+		<string>font_suit_9.ttf</string>
+		<string>Aleo-Regular.otf</string>
+		<string>TektonPro-BoldCond.otf</string>
+		<string>tahoma.ttf</string>
+		<string>style4.TTF</string>
+		<string>font38.ttf</string>
+		<string>BRLNSR_6.TTF</string>
+		<string>PoetsenOne-Regular_5.ttf</string>
+		<string>DancingScript_2.ttf</string>
+		<string>PoetsenOne-Regular_5.ttf</string>
+		<string>aqua_2.ttf</string>
+		<string>Poppins-ExtraBoldItalic.otf</string>
+		<string>learning_curve_bold_ot_tt.ttf</string>
+		<string>Bira_PERSONAL_USE_ONLY_D.ttf</string>
+		<string>Poppins-Regular.otf</string>
+		<string>Poppins-Bold.otf</string>
+		<string>Blockletter_9.otf</string>
+		<string>NunitoSans-SemiBold.ttf</string>
+		<string>Gorditas-Regular.ttf</string>
+		<string>CocoGothicSmallCapsBold.ttf</string>
+		<string>Poppins-SemiBold.otf</string>
+		<string>Poppins-Medium.otf</string>
+		<string>American Purpose_9.ttf</string>
+		<string>3d.ttf</string>
+		<string>Montserrat-Regular.otf</string>
+		<string>Roboto-Regular.ttf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+</dict>
+</plist>
